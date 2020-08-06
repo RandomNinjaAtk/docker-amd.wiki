@@ -12,7 +12,7 @@
 The naming is completely controlled by your Lidarr configuration upon successful import
 
 #### Q: It cannot find albums that I know should be available
-Musicbrainz (https://musicbrainz.org) is a community managed database, while not perfect, it empowers users to be able to add/update/enchance it. Adding the music album (with url) to the relevant artist on Musicbrainz, will enable the script to automatically download the requested video.
+Musicbrainz (https://musicbrainz.org) is a community managed database, while not perfect, it empowers users to be able to add/update/enhance it. Adding the music album (with url) to the relevant artist on Musicbrainz, will enable the script to automatically download the requested album.
 
 #### Q: Why should I spend time updating Musicbrainz?
 Updating Musicbrainz means you are helping the world! If everyone in the community spent a small amount of time updating the database with the Music. Then everyone in the community would benefit from those updates. IE: User1 updates their favorite artist with new albums and User2 does the same thing for their favorite artist. Now both users can download music for both artists as a result of both putting in a little effort.
