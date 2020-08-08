@@ -14,7 +14,7 @@
 
 > How to build from github
 > 1. pull image `sudo docker build github.com/RandomNinjaAtk/docker-amd -t docker-amd:latest` You’ll see Docker step through each instruction of Dockerfile, building up your image as it goes. If successful, the build process should end with a message Successfully tagged docker-amd:latest.
-> 2. run container `sudo docker run docker-amd`
+> 2. run container `sudo docker run --name docker-amd -it docker-amd`
 
 > How to configure 
 > 1. ???
