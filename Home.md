@@ -21,7 +21,7 @@ Updating Musicbrainz means you are helping the world! If everyone in the communi
 Musicbrainz is limited to 1 api query per second. So depending how many api requests are needed, it can take considerable time to build the initial cache. The only way to speed this up is to use a mirror and in that case, you can increase the ratelimit to a desired setting. Linuxserver.io conveniently provide a dockerized Musicbrainz mirror that you can self host for this purpose, for more info: https://hub.docker.com/r/linuxserver/musicbrainz/
 
 #### Q: How do I import the Music into Lidarr:
-Lidarr is automatically notified and will import files if it matches a release using its internal matching engine. Files that are not imported will be found in the download directory `$DOWNLOADS/amd/import`
+Lidarr is automatically notified and will import files if it matches a release using its internal matching engine. Files that are not imported will be found in the download directory `/downloads-amd/amd/import`
 
 
 
