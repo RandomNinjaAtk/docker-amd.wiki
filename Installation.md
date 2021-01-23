@@ -13,7 +13,7 @@ How to install docker:
 8. Docker should now be installed, the daemon and the process should be started at boot time. Check if it works: `sudo systemctl status docker`
 
 How to build from github:
-1. pull image `sudo docker build github.com/RandomNinjaAtk/docker-amd -t docker-amd:latest` You’ll see Docker step through each instruction of Dockerfile, building up your image as it goes. If successful, the build process should end with a message Successfully tagged docker-amd:latest.
+1. pull image `sudo docker build github.com/RandomNinjaAtk/docker-amd -t docker-amd:latest -f Dockerfile.amd64` You’ll see Docker step through each instruction of Dockerfile, building up your image as it goes. If successful, the build process should end with a message Successfully tagged docker-amd:latest.
 
 How to min. configure & start:
 1. example command: 
