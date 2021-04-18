@@ -22,5 +22,5 @@ How to min. configure & start:
 How to update:
 1. `sudo docker stop docker-amd`
 2. `sudo docker rm docker-amd`
-3. `sudo docker build github.com/RandomNinjaAtk/docker-amd -t docker-amd:latest`
+3. `sudo docker build github.com/RandomNinjaAtk/docker-amd -t docker-amd:latest -f Dockerfile.amd64`
 4. `sudo docker run -d --name='docker-amd' -e 'LidarrUrl'='http://192.168.10.10:8686' -e 'LidarrAPIkey'='KEY' -e 'ARL_TOKEN'='KEY' -e 'quality'='320' -v '/media/downloads/completed/music/':'/downloads-amd':'rw' 'docker-amd' `
